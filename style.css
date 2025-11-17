@@ -1,0 +1,80 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: sans-serif;
+}
+
+.header-sad ul{
+    height: 50px;
+    display: flex;
+    justify-content: center;
+}
+.header-sad ul li{
+    display: inline-block;
+    padding: 40px 15px;
+}
+.header-sad ul li a{
+    text-decoration: none;
+    text-transform: uppercase;
+    color: white;
+    padding: 5px 10px;
+    font-size: 20px;
+}
+.header-sad ul li a:hover{
+    background-color: white;
+    color:#000;
+    transition: 0.2s ease-in-out;
+}
+.header-sad h2{
+    text-align: center;
+    color: white;
+    font-size: 60px;
+    margin-top:15%;
+    margin-bottom:20px;
+    text-transform: uppercase;
+}
+.header-sad p{
+    text-align: center;
+    color: #ddd;
+    font-size: 18px;
+    width: 35%;
+    margin: auto;
+}
+.header-sad{
+    z-index: 1;
+    background: linear-gradient(-45deg,
+        #1e1f33,
+        #3a2e5e,
+        #5b4a7d,
+        #7d6e8e,
+        #a7a6c2,
+        #6c7fa3,
+        #3b4c63
+    );
+    background-size: 600% 600%;
+    width: 100%;
+    height: 100vh;
+
+    /* Sekin, chuqur, yumshoq */
+    animation: sadAnimate 25s ease-in-out infinite;
+}
+
+@keyframes sadAnimate {
+    0%{
+        background-position: 0% 50%;
+    }
+    25%{
+        background-position: 50% 100%;
+    }
+    50%{
+        background-position: 100% 50%;
+    }
+    75%{
+        background-position: 50% 0%;
+    }
+    100%{
+        background-position: 0% 50%;
+    }
+}
